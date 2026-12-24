@@ -1,0 +1,16 @@
+{
+  "validar-excepciones-java": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|replace_file_content|write_to_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python validar-negocio.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

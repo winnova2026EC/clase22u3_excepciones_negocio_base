@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "python .agents/validar-negocio.py",
+        "matcher": "Write|Edit|StrReplace|write_file|edit_file",
+        "timeout": 10
+      }
+    ]
+  }
+}
